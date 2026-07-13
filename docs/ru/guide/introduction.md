@@ -18,11 +18,11 @@
 
 Библиотека сознательно остаётся в нише «headless-паттерны состояния» и **не** дублирует экосистему:
 
-| Задача | Инструмент |
-| --- | --- |
-| операторы (debounce, interval, condition) | [patronum](https://patronum.effector.dev) |
-| браузерные API (сеть, видимость, media query) | [@withease/web-api](https://withease.effector.dev/web-api/) |
-| персистентность | [effector-storage](https://github.com/yumauri/effector-storage) |
-| загрузка данных | [effector-refetch](https://github.com/Olovyannikov/effector-refetch) / [farfetched](https://ff.effector.dev) |
+| Задача                                        | Инструмент                                                                                                   |
+| --------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| операторы (debounce, interval, condition)     | [patronum](https://patronum.effector.dev)                                                                    |
+| браузерные API (сеть, видимость, media query) | [@withease/web-api](https://withease.effector.dev/web-api/)                                                  |
+| персистентность                               | [effector-storage](https://github.com/yumauri/effector-storage)                                              |
+| загрузка данных                               | [effector-refetch](https://github.com/Olovyannikov/effector-refetch) / [farfetched](https://ff.effector.dev) |
 
 Готовы? Переходите к [Быстрому старту](./getting-started).

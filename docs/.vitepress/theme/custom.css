@@ -4,20 +4,20 @@
  */
 :root {
   /* Акцент (ссылки, активные пункты, кнопки) */
-  --vp-c-brand-1: #D2560A;
-  --vp-c-brand-2: #FF6A1A;
-  --vp-c-brand-3: #FF7A00;
+  --vp-c-brand-1: #d2560a;
+  --vp-c-brand-2: #ff6a1a;
+  --vp-c-brand-3: #ff7a00;
   --vp-c-brand-soft: rgba(255, 122, 0, 0.14);
 
   /* Тёплые нейтрали вместо серых по умолчанию */
-  --vp-c-bg: #FBF6F1;
-  --vp-c-bg-alt: #F3ECE3;
-  --vp-c-bg-soft: #F6EFE8;
+  --vp-c-bg: #fbf6f1;
+  --vp-c-bg-alt: #f3ece3;
+  --vp-c-bg-soft: #f6efe8;
 
   /* Сплошные кнопки */
   --vp-button-brand-bg: var(--vp-c-brand-3);
-  --vp-button-brand-hover-bg: #FF6A1A;
-  --vp-button-brand-active-bg: #E85D0C;
+  --vp-button-brand-hover-bg: #ff6a1a;
+  --vp-button-brand-active-bg: #e85d0c;
   --vp-button-brand-border: transparent;
   --vp-button-brand-hover-border: transparent;
   --vp-button-brand-text: #fff;
@@ -25,7 +25,7 @@
 
   /* Градиент расплава на имени в hero */
   --vp-home-hero-name-color: transparent;
-  --vp-home-hero-name-background: linear-gradient(120deg, #FF2D00 0%, #FF7A00 55%, #FFC400 100%);
+  --vp-home-hero-name-background: linear-gradient(120deg, #ff2d00 0%, #ff7a00 55%, #ffc400 100%);
 
   /* Сияние под логотипом: в светлой теме — деликатный ореол на полупрозрачных
      тёплых тонах, иначе плотная заливка того же оттенка топит сам знак. */
@@ -38,25 +38,27 @@
 }
 
 .dark {
-  --vp-c-brand-1: #FF8A3D;
-  --vp-c-brand-2: #FF7A00;
-  --vp-c-brand-3: #E85D0C;
+  --vp-c-brand-1: #ff8a3d;
+  --vp-c-brand-2: #ff7a00;
+  --vp-c-brand-3: #e85d0c;
   --vp-c-brand-soft: rgba(255, 122, 0, 0.18);
 
-  --vp-c-bg: #17120E;
-  --vp-c-bg-alt: #1E1813;
-  --vp-c-bg-soft: #221A15;
+  --vp-c-bg: #17120e;
+  --vp-c-bg-alt: #1e1813;
+  --vp-c-bg-soft: #221a15;
 
-  --vp-button-brand-bg: #E85D0C;
-  --vp-button-brand-hover-bg: #FF7A00;
-  --vp-button-brand-active-bg: #FF8A3D;
+  --vp-button-brand-bg: #e85d0c;
+  --vp-button-brand-hover-bg: #ff7a00;
+  --vp-button-brand-active-bg: #ff8a3d;
 
   /* На тёмном фоне знак светлый и контрастный — свечение можно ярче. */
-  --vp-home-hero-image-background-image: linear-gradient(-45deg, #FF2D00 30%, #FFC400);
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, #ff2d00 30%, #ffc400);
   --vp-home-hero-image-filter: blur(64px);
 }
 
 /* Мягче свечение на узких экранах, чтобы не заливало текст */
 @media (max-width: 640px) {
-  :root { --vp-home-hero-image-filter: blur(44px); }
+  :root {
+    --vp-home-hero-image-filter: blur(44px);
+  }
 }

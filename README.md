@@ -33,7 +33,9 @@ function QuantityPicker() {
     <div>
       <button onClick={onDecrement}>−</button>
       {count}
-      <button onClick={onIncrement} disabled={isMax}>+</button>
+      <button onClick={onIncrement} disabled={isMax}>
+        +
+      </button>
     </div>
   );
 }
@@ -41,11 +43,11 @@ function QuantityPicker() {
 
 ## Factories
 
-| Factory | What it models |
-| --- | --- |
-| `createDisclosure` | Boolean open/close state: modals, popovers, drawers, accordion sections |
-| `createCounter` | Bounded counter with `min`/`max`/`step` and `$isMin`/`$isMax` |
-| `createRefStore` | DOM element in a store (`null` outside mount), excluded from SSR serialization |
+| Factory            | What it models                                                                 |
+| ------------------ | ------------------------------------------------------------------------------ |
+| `createDisclosure` | Boolean open/close state: modals, popovers, drawers, accordion sections        |
+| `createCounter`    | Bounded counter with `min`/`max`/`step` and `$isMin`/`$isMax`                  |
+| `createRefStore`   | DOM element in a store (`null` outside mount), excluded from SSR serialization |
 
 More on the way — see [ROADMAP.md](./ROADMAP.md).
 

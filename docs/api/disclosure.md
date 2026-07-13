@@ -10,19 +10,19 @@ const modal = createDisclosure({ open: false });
 
 ## Config
 
-| Option | Type | Default | Description |
-| --- | --- | --- | --- |
+| Option | Type      | Default | Description        |
+| ------ | --------- | ------- | ------------------ |
 | `open` | `boolean` | `false` | Initial open state |
 
 ## Returns
 
-| Unit | Type | Description |
-| --- | --- | --- |
-| `$open` | `Store<boolean>` | Current open state |
-| `opened` | `EventCallable<void>` | Force open |
-| `closed` | `EventCallable<void>` | Force close |
-| `toggle` | `EventCallable<void>` | Flip the current state |
-| `set` | `EventCallable<boolean>` | Set an explicit value |
+| Unit     | Type                     | Description            |
+| -------- | ------------------------ | ---------------------- |
+| `$open`  | `Store<boolean>`         | Current open state     |
+| `opened` | `EventCallable<void>`    | Force open             |
+| `closed` | `EventCallable<void>`    | Force close            |
+| `toggle` | `EventCallable<void>`    | Flip the current state |
+| `set`    | `EventCallable<boolean>` | Set an explicit value  |
 
 ## `@@unitShape`
 

@@ -18,11 +18,11 @@ Every project grows its own `createDisclosure` and copies it between features. T
 
 The library deliberately stays in the "headless state patterns" niche and does **not** duplicate the ecosystem:
 
-| Need | Use |
-| --- | --- |
-| operators (debounce, interval, condition) | [patronum](https://patronum.effector.dev) |
-| browser APIs (network, visibility, media query) | [@withease/web-api](https://withease.effector.dev/web-api/) |
-| persistence | [effector-storage](https://github.com/yumauri/effector-storage) |
-| data fetching | [effector-refetch](https://github.com/Olovyannikov/effector-refetch) / [farfetched](https://ff.effector.dev) |
+| Need                                            | Use                                                                                                          |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| operators (debounce, interval, condition)       | [patronum](https://patronum.effector.dev)                                                                    |
+| browser APIs (network, visibility, media query) | [@withease/web-api](https://withease.effector.dev/web-api/)                                                  |
+| persistence                                     | [effector-storage](https://github.com/yumauri/effector-storage)                                              |
+| data fetching                                   | [effector-refetch](https://github.com/Olovyannikov/effector-refetch) / [farfetched](https://ff.effector.dev) |
 
 Ready? Head to [Getting started](./getting-started).

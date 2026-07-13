@@ -21,7 +21,7 @@ The fix is to make the plugin treat your factory calls as factories: it then sta
 :::
 
 ::: warning Don't hide `invoke()` inside a wrapper
-A tempting shortcut — `export const createDisclosure = (cfg) => invoke(factory, cfg)` — **breaks** this. The unique-sid mechanism keys off the *call site of `invoke`*; hidden inside the library it becomes a single call site, so every instance in your whole app shares one sid and hydration goes wrong. Keep the factory a plain exported function and let the `factories` list do the wiring.
+A tempting shortcut — `export const createDisclosure = (cfg) => invoke(factory, cfg)` — **breaks** this. The unique-sid mechanism keys off the _call site of `invoke`_; hidden inside the library it becomes a single call site, so every instance in your whole app shares one sid and hydration goes wrong. Keep the factory a plain exported function and let the `factories` list do the wiring.
 :::
 
 ## Testing with `fork`

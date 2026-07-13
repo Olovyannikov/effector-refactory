@@ -10,19 +10,19 @@ const modal = createDisclosure({ open: false });
 
 ## Конфиг
 
-| Опция | Тип | По умолчанию | Описание |
-| --- | --- | --- | --- |
-| `open` | `boolean` | `false` | Начальное состояние |
+| Опция  | Тип       | По умолчанию | Описание            |
+| ------ | --------- | ------------ | ------------------- |
+| `open` | `boolean` | `false`      | Начальное состояние |
 
 ## Возвращает
 
-| Юнит | Тип | Описание |
-| --- | --- | --- |
-| `$open` | `Store<boolean>` | Текущее состояние |
-| `opened` | `EventCallable<void>` | Принудительно открыть |
-| `closed` | `EventCallable<void>` | Принудительно закрыть |
-| `toggle` | `EventCallable<void>` | Переключить |
-| `set` | `EventCallable<boolean>` | Задать явное значение |
+| Юнит     | Тип                      | Описание              |
+| -------- | ------------------------ | --------------------- |
+| `$open`  | `Store<boolean>`         | Текущее состояние     |
+| `opened` | `EventCallable<void>`    | Принудительно открыть |
+| `closed` | `EventCallable<void>`    | Принудительно закрыть |
+| `toggle` | `EventCallable<void>`    | Переключить           |
+| `set`    | `EventCallable<boolean>` | Задать явное значение |
 
 ## `@@unitShape`
 

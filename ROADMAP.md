@@ -30,8 +30,9 @@
 ## Infrastructure
 
 - [x] VitePress docs (en + ru)
-- [ ] CI (typecheck + tests + build)
-- [ ] docs deploy (gh-pages) + PR previews
+- [x] docs deploy (gh-pages)
+- [x] CI (typecheck + format:check + tests + build)
+- [ ] PR docs previews
 - [ ] changesets + automated releases
 - [ ] size-limit
 - [ ] eslint + eslint-plugin-effector

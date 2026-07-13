@@ -34,11 +34,7 @@ import { modal } from './model';
 function EditButton() {
   const { isOpened, onOpen, onClose } = useUnit(modal);
 
-  return (
-    <button onClick={isOpened ? onClose : onOpen}>
-      {isOpened ? 'Закрыть' : 'Изменить'}
-    </button>
-  );
+  return <button onClick={isOpened ? onClose : onOpen}>{isOpened ? 'Закрыть' : 'Изменить'}</button>;
 }
 ```
 

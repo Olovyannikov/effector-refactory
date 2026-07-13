@@ -12,16 +12,16 @@ const anchor = createRefStore<HTMLButtonElement>();
 
 ## Type parameter
 
-| Param | Default | Description |
-| --- | --- | --- |
-| `T` | `Element` | Type of the stored element / ref target |
+| Param | Default   | Description                             |
+| ----- | --------- | --------------------------------------- |
+| `T`   | `Element` | Type of the stored element / ref target |
 
 ## Returns
 
-| Unit | Type | Description |
-| --- | --- | --- |
-| `$ref` | `Store<T \| null>` | Current element, `null` until mounted / after unmount |
-| `setRef` | `EventCallable<T \| null>` | Set (or clear) the element |
+| Unit     | Type                       | Description                                           |
+| -------- | -------------------------- | ----------------------------------------------------- |
+| `$ref`   | `Store<T \| null>`         | Current element, `null` until mounted / after unmount |
+| `setRef` | `EventCallable<T \| null>` | Set (or clear) the element                            |
 
 ## `@@unitShape`
 
