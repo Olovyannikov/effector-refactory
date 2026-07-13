@@ -2,7 +2,7 @@
 
 `effector-refactory` is a collection of **reusable [Effector](https://effector.dev) factories** — the small, headless state patterns you end up rewriting in every app: a disclosure (open/close) state, a bounded counter, a DOM ref in a store, and more.
 
-Think [react-use](https://github.com/streamich/react-use), but framework-agnostic and made of plain effector units. No UI, no hooks lock-in — just stores and events you wire with `sample`.
+Think [reactuse.org](https://reactuse.org/), but framework-agnostic and made of plain effector units. No UI, no hooks lock-in — just stores and events you wire with `sample`.
 
 ## Why
 

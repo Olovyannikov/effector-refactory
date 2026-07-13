@@ -1,6 +1,6 @@
 # effector-refactory
 
-Reusable [Effector](https://effector.dev) factories — headless state patterns you re-create in every app: disclosure, counter, ref store and more. Think [react-use](https://github.com/streamich/react-use), but framework-agnostic and made of effector units.
+Reusable [Effector](https://effector.dev) factories — headless state patterns you re-create in every app: disclosure, counter, ref store and more. Think [reactuse.org](https://reactuse.org/), but framework-agnostic and made of effector units.
 
 - **Headless** — pure effector units, no UI, no framework lock-in.
 - **Zero ceremony** — factories are plain functions: `createDisclosure()`, no wrappers.
