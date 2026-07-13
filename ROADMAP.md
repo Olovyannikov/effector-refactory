@@ -7,6 +7,9 @@
 - [x] `createDisclosure` — boolean open/close state
 - [x] `createCounter` — bounded counter
 - [x] `createRefStore` — DOM element in a store
+- [x] `createPagination` — page cursor with clamping and late-known total
+- [x] `createStepper` — wizard steps with progress
+- [x] `createHistory` — undo/redo over any store
 
 ### Collections
 
@@ -17,9 +20,6 @@
 ### UI patterns
 
 - [ ] `createMultiDisclosure` — a keyed group of disclosures (accordion, sidebar sections)
-- [ ] `createPagination` — `$page`, `$pageSize`, `next`, `prev`, `$canNext`, `$canPrev`
-- [ ] `createStepper` — wizard steps: `$step`, `next`, `back`, `goTo`, `$isFirst`, `$isLast`, `$progress`
-- [ ] `createHistory` — undo/redo over any store: `undo`, `redo`, `$canUndo`, `$canRedo`
 - [ ] `createField` — `$value`, `$error`, `$touched`, `change`, `blur`, `validate`
 
 ### Timing (on top of patronum)

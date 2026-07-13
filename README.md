@@ -48,6 +48,9 @@ function QuantityPicker() {
 | `createDisclosure` | Boolean open/close state: modals, popovers, drawers, accordion sections        |
 | `createCounter`    | Bounded counter with `min`/`max`/`step` and `$isMin`/`$isMax`                  |
 | `createRefStore`   | DOM element in a store (`null` outside mount), excluded from SSR serialization |
+| `createPagination` | 1-based page cursor with clamping, `$canNext`/`$canPrev`, late-known total     |
+| `createStepper`    | Wizard steps: clamped 0-based cursor, `$isFirst`/`$isLast`/`$progress`         |
+| `createHistory`    | Undo/redo over any writable store with a depth limit                           |
 
 More on the way — see [ROADMAP.md](./ROADMAP.md).
 
