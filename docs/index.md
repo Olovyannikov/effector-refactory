@@ -5,6 +5,9 @@ hero:
   name: effector-refactory
   text: Reusable Effector factories
   tagline: Headless state patterns you re-create in every app — disclosure, counter, ref store and more. Plain functions, zero ceremony, SSR-safe.
+  image:
+    src: /logo.svg
+    alt: effector-refactory
   actions:
     - theme: brand
       text: Get started

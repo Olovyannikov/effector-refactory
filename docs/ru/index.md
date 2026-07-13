@@ -5,6 +5,9 @@ hero:
   name: effector-refactory
   text: Переиспользуемые фабрики Effector
   tagline: Headless-паттерны состояния, которые вы пишете заново в каждом проекте — disclosure, counter, ref store и не только. Обычные функции, никакой церемонии, SSR-safe.
+  image:
+    src: /logo.svg
+    alt: effector-refactory
   actions:
     - theme: brand
       text: Начать

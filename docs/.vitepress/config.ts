@@ -55,11 +55,15 @@ const ruSidebar = {
   ],
 };
 
+// Overridable for per-PR previews (gh-pages subfolder). head <link> hrefs need
+// this prefix manually — VitePress only prepends base to theme/asset refs.
+const base = process.env.DOCS_BASE || '/effector-refactory/';
+
 export default defineConfig({
   title: 'effector-refactory',
   description: 'Reusable Effector factories — headless state patterns',
-  // Overridable for per-PR previews (gh-pages subfolder).
-  base: process.env.DOCS_BASE || '/effector-refactory/',
+  base,
+  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}favicon.svg` }]],
   lastUpdated: true,
   cleanUrls: true,
   markdown: {
@@ -73,6 +77,7 @@ export default defineConfig({
     ],
   },
   themeConfig: {
+    logo: '/logo.svg',
     socialLinks: [{ icon: 'github', link: 'https://github.com/Olovyannikov/effector-refactory' }],
     search: { provider: 'local' },
   },

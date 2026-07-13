@@ -13,13 +13,13 @@ pnpm add effector-refactory effector
 Factories are plain functions. Call them at module level and wire the result with `sample`:
 
 ```ts twoslash
-import { sample } from 'effector';
+import { createEvent, sample } from 'effector';
 import { createDisclosure } from 'effector-refactory';
 
 export const modal = createDisclosure();
+export const editRequested = createEvent();
 
 // open it from anywhere
-declare const editRequested: import('effector').Event<void>;
 sample({ clock: editRequested, target: modal.opened });
 ```
 

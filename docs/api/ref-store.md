@@ -49,13 +49,13 @@ function AnchorButton() {
 ```
 
 ```ts twoslash
-import { sample, createEffect } from 'effector';
+import { createEvent, createEffect, sample } from 'effector';
 import { createRefStore } from 'effector-refactory';
 
+const scrollRequested = createEvent();
 const anchor = createRefStore<HTMLButtonElement>();
 const scrollToFx = createEffect((el: HTMLButtonElement) => el.scrollIntoView());
 
-declare const scrollRequested: import('effector').Event<void>;
 sample({
   clock: scrollRequested,
   source: anchor.$ref,

@@ -41,12 +41,12 @@ const modal = createDisclosure({ open: false });
 ## Example
 
 ```ts twoslash
-import { sample } from 'effector';
+import { createEvent, sample } from 'effector';
 import { createDisclosure } from 'effector-refactory';
 
+const formSaved = createEvent();
 const filters = createDisclosure();
 
 // close the drawer once the form is saved
-declare const formSaved: import('effector').Event<void>;
 sample({ clock: formSaved, target: filters.closed });
 ```

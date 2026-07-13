@@ -13,13 +13,13 @@ pnpm add effector-refactory effector
 Фабрики — обычные функции. Вызывайте их на уровне модуля и связывайте результат через `sample`:
 
 ```ts twoslash
-import { sample } from 'effector';
+import { createEvent, sample } from 'effector';
 import { createDisclosure } from 'effector-refactory';
 
 export const modal = createDisclosure();
+export const editRequested = createEvent();
 
 // открыть откуда угодно
-declare const editRequested: import('effector').Event<void>;
 sample({ clock: editRequested, target: modal.opened });
 ```
 
