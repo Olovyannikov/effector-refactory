@@ -1,0 +1,71 @@
+{
+  "name": "effector-refactory",
+  "version": "0.0.1",
+  "description": "Reusable Effector factories — headless state patterns: disclosure, counter, ref store and more",
+  "keywords": [
+    "effector",
+    "factories",
+    "state",
+    "headless",
+    "disclosure",
+    "counter",
+    "unitShape"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Olovyannikov/effector-refactory.git"
+  },
+  "bugs": "https://github.com/Olovyannikov/effector-refactory/issues",
+  "author": "Ilya Olovyannikov",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "ROADMAP.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "vite build && node scripts/dual-dts.mjs",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "pnpm run build"
+  },
+  "peerDependencies": {
+    "effector": ">=23"
+  },
+  "devDependencies": {
+    "effector": "^23.2.2",
+    "prettier": "^3.8.3",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.11",
+    "vite-plugin-dts": "^4.5.4",
+    "vitest": "^2.1.9"
+  },
+  "packageManager": "pnpm@10.32.1",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

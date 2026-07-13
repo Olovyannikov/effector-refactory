@@ -1,0 +1,37 @@
+# Roadmap
+
+## Factories
+
+### Shipped
+
+- [x] `createDisclosure` — boolean open/close state
+- [x] `createCounter` — bounded counter
+- [x] `createRefStore` — DOM element in a store
+
+### Collections
+
+- [ ] `createSetStore` — add/remove/toggle/clear over a `Set`
+- [ ] `createListStore` — append/prepend/removeAt/move
+- [ ] `createSelection` — single/multi selection: `$selected`, `select`, `deselect`, `toggle`
+
+### UI patterns
+
+- [ ] `createMultiDisclosure` — a keyed group of disclosures (accordion, sidebar sections)
+- [ ] `createPagination` — `$page`, `$pageSize`, `next`, `prev`, `$canNext`, `$canPrev`
+- [ ] `createStepper` — wizard steps: `$step`, `next`, `back`, `goTo`, `$isFirst`, `$isLast`, `$progress`
+- [ ] `createHistory` — undo/redo over any store: `undo`, `redo`, `$canUndo`, `$canRedo`
+- [ ] `createField` — `$value`, `$error`, `$touched`, `change`, `blur`, `validate`
+
+### Timing (on top of patronum)
+
+- [ ] `createCountdown` — `start`, `stop`, `$remaining`, `done`
+- [ ] `createCooldown` — "no more often than once per N ms" ("resend in 30 s" buttons)
+
+## Infrastructure
+
+- [ ] CI (typecheck + tests + build)
+- [ ] changesets + automated releases
+- [ ] size-limit
+- [ ] VitePress docs (en + ru)
+- [ ] eslint + eslint-plugin-effector
+- [ ] lefthook + commitlint
